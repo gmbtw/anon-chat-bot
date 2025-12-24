@@ -1,0 +1,73 @@
+[
+  {
+    "id": 1,
+    "sender_id": 1972239316,
+    "sender_username": "Gmbtwqq",
+    "sender_role": "user",
+    "sender_gender": "Мужской",
+    "sender_age": 16,
+    "media_type": "photo",
+    "timestamp": "2025-12-05T16:13:08.411514",
+    "date_display": "05.12.2025 16:13:08",
+    "file_id": "AgACAgIAAxkBAANwaTK-QyYTc2_ep21zLsRbbXVDMA4AAvsOaxunN5BJe4_fVLc-uQQBAAMCAAN4AAM2BA",
+    "file_path": "media_db/photos/1972239316_20251205_161308_411514.jpg",
+    "caption": null,
+    "chat_with": 7478009416
+  },
+  {
+    "user_id": 7478009416,
+    "username": "sxzxtsv",
+    "timestamp": "2025-12-24T12:42:24.153969",
+    "caption": null,
+    "media_type": "text",
+    "text": "привет"
+  },
+  {
+    "user_id": 1972239316,
+    "username": null,
+    "timestamp": "2025-12-24T12:42:29.469309",
+    "caption": null,
+    "media_type": "text",
+    "text": "сало"
+  },
+  {
+    "user_id": 7478009416,
+    "username": "sxzxtsv",
+    "timestamp": "2025-12-24T12:42:33.772641",
+    "caption": null,
+    "media_type": "text",
+    "text": "как дела?"
+  },
+  {
+    "user_id": 1972239316,
+    "username": null,
+    "timestamp": "2025-12-24T12:42:48.471004",
+    "caption": null,
+    "media_type": "text",
+    "text": "отлично ты как?"
+  },
+  {
+    "user_id": 7478009416,
+    "username": "sxzxtsv",
+    "timestamp": "2025-12-24T12:43:54.304204",
+    "caption": null,
+    "media_type": "text",
+    "text": "заебись"
+  },
+  {
+    "user_id": 7478009416,
+    "username": "sxzxtsv",
+    "timestamp": "2025-12-24T12:44:01.352103",
+    "caption": null,
+    "media_type": "text",
+    "text": "/stop"
+  },
+  {
+    "user_id": 7478009416,
+    "username": "sxzxtsv",
+    "timestamp": "2025-12-24T12:44:05.314795",
+    "caption": null,
+    "media_type": "text",
+    "text": "/stop"
+  }
+]

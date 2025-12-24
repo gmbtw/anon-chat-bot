@@ -1,0 +1,36 @@
+2025-12-24 13:50:57,136 - __main__ - INFO - 📂 Загружено 8 медиафайлов
+2025-12-24 13:50:57,149 - __main__ - ERROR - Ошибка загрузки профиля 1972239316: name 'Gender' is not defined
+2025-12-24 13:50:57,150 - __main__ - ERROR - Ошибка загрузки профиля 7478009416: name 'Gender' is not defined
+2025-12-24 13:50:57,150 - __main__ - INFO - 👤 Загружено 2 профилей
+2025-12-24 13:50:57,157 - __main__ - INFO - Запуск бота с автопином...
+2025-12-24 13:50:57,461 - aiogram.dispatcher - INFO - Start polling
+2025-12-24 13:50:57,590 - aiogram.dispatcher - INFO - Run polling for bot @anon1mfree_bot id=8558964403 - 'Бесплатный Анон Чат Бот'
+2025-12-24 13:52:17,089 - __main__ - INFO - 💾 Сохранено 1 профилей
+2025-12-24 13:52:17,090 - __main__ - INFO - 👑 Создан новый админ: 7478009416 (@sxzxtsv)
+2025-12-24 13:52:17,437 - aiogram.event - INFO - Update id=326042428 is handled. Duration 360 ms by bot id=8558964403
+2025-12-24 13:52:24,856 - aiogram.event - INFO - Update id=326042429 is handled. Duration 125 ms by bot id=8558964403
+2025-12-24 13:52:26,344 - __main__ - INFO - 💾 Сохранено 1 профилей
+2025-12-24 13:52:26,628 - aiogram.event - INFO - Update id=326042430 is handled. Duration 280 ms by bot id=8558964403
+2025-12-24 13:52:29,150 - aiogram.event - INFO - Update id=326042431 is handled. Duration 125 ms by bot id=8558964403
+2025-12-24 13:52:31,647 - aiogram.event - INFO - Update id=326042432 is handled. Duration 109 ms by bot id=8558964403
+2025-12-24 13:52:50,260 - aiogram.dispatcher - INFO - Polling stopped for bot @anon1mfree_bot id=8558964403 - 'Бесплатный Анон Чат Бот'
+2025-12-24 13:52:50,260 - aiogram.dispatcher - INFO - Polling stopped
+2025-12-24 13:53:55,000 - __main__ - INFO - 📂 Загружено 8 медиафайлов
+2025-12-24 13:53:55,011 - __main__ - ERROR - Ошибка загрузки профиля 7478009416: name 'Gender' is not defined
+2025-12-24 13:53:55,011 - __main__ - INFO - 👤 Загружено 1 профилей
+2025-12-24 13:53:55,017 - __main__ - INFO - Запуск бота с автопином...
+2025-12-24 13:53:55,396 - aiogram.dispatcher - INFO - Start polling
+2025-12-24 13:53:55,504 - aiogram.dispatcher - INFO - Run polling for bot @anon1mfree_bot id=8558964403 - 'Бесплатный Анон Чат Бот'
+2025-12-24 13:54:29,246 - __main__ - INFO - 💾 Сохранено 1 профилей
+2025-12-24 13:54:29,246 - __main__ - INFO - 👑 Создан новый админ: 7478009416 (@sxzxtsv)
+2025-12-24 13:54:29,645 - aiogram.event - INFO - Update id=326042433 is handled. Duration 406 ms by bot id=8558964403
+2025-12-24 13:54:31,787 - aiogram.event - INFO - Update id=326042434 is handled. Duration 218 ms by bot id=8558964403
+2025-12-24 13:54:33,267 - __main__ - INFO - 💾 Сохранено 1 профилей
+2025-12-24 13:54:33,575 - aiogram.event - INFO - Update id=326042435 is handled. Duration 311 ms by bot id=8558964403
+2025-12-24 13:54:35,593 - aiogram.event - INFO - Update id=326042436 is handled. Duration 156 ms by bot id=8558964403
+2025-12-24 13:54:39,999 - __main__ - INFO - 💾 Сохранено 1 профилей
+2025-12-24 13:54:40,269 - aiogram.event - INFO - Update id=326042437 is handled. Duration 265 ms by bot id=8558964403
+2025-12-24 13:54:44,430 - __main__ - INFO - 💾 Сохранено 1 профилей
+2025-12-24 13:54:44,960 - aiogram.event - INFO - Update id=326042438 is handled. Duration 530 ms by bot id=8558964403
+2025-12-24 13:57:36,193 - aiogram.dispatcher - INFO - Polling stopped for bot @anon1mfree_bot id=8558964403 - 'Бесплатный Анон Чат Бот'
+2025-12-24 13:57:36,193 - aiogram.dispatcher - INFO - Polling stopped
